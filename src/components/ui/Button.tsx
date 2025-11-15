@@ -17,9 +17,9 @@ export const Button = ({
   <button
     type={type}
     className={classMerger(
-      'bg-linear-to-r from-primary-background to-secondary-background text-light font-mono',
+      'font-medium bg-linear-to-r from-primary-background to-secondary-background text-light font-mono',
       'rounded-full py-3 px-6 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2',
-      'focus-visible:ring-primary-background hover:cursor-pointer hover:brightness-125',
+      'focus-visible:ring-primary-background hover:cursor-pointer hover:brightness-125 transition-colors',
       className,
     )}
     {...props}

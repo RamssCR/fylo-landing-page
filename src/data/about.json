@@ -1,0 +1,17 @@
+[
+  {
+    "id": "fylo-landing-page-about-1",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "icon": "/images/icon-location.svg"
+  },
+  {
+    "id": "fylo-landing-page-about-2",
+    "description": "+1-543-123-4567",
+    "icon": "/images/icon-phone.svg"
+  },
+  {
+    "id": "fylo-landing-page-about-3",
+    "description": "example@fylo.com",
+    "icon": "/images/icon-email.svg"
+  }
+]

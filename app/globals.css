@@ -11,6 +11,7 @@
 
   --light: oklch(96.628% 0.01348 264.644);
   --error: oklch(66.161% 0.22493 25.863);
+  --success: oklch(65.41% 0.19221 136.524);
 }
 
 @theme {
@@ -24,6 +25,7 @@
 
   --color-light: var(--light);
   --color-error: var(--error);
+  --color-success: var(--success);
 }
 
 @theme inline {
@@ -33,7 +35,7 @@
 
 body {
   font-size: 14px;
-  background-color: var(--background);
+  background-color: var(--muted);
   font-family: var(--font-raleway);
   color: var(--light);
 }

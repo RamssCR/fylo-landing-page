@@ -1,0 +1,17 @@
+[
+  {
+    "id": "link-to-fylo-features-page",
+    "label": "Features",
+    "url": "/"
+  },
+  {
+    "id": "link-to-fylo-team-page",
+    "label": "Team",
+    "url": "/"
+  },
+  {
+    "id": "link-to-fylo-signin-page",
+    "label": "Sign In",
+    "url": "/"
+  }
+]

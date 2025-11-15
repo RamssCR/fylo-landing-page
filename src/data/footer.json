@@ -1,0 +1,37 @@
+[
+  {
+    "id": "fylo-landing-page-footer-links-1",
+    "label": "About Us",
+    "url": "/"
+  },
+  {
+    "id": "fylo-landing-page-footer-links-2",
+    "label": "Jobs",
+    "url": "/"
+  },
+  {
+    "id": "fylo-landing-page-footer-links-3",
+    "label": "Press",
+    "url": "/"
+  },
+  {
+    "id": "fylo-landing-page-footer-links-4",
+    "label": "Blog",
+    "url": "/"
+  },
+  {
+    "id": "fylo-landing-page-footer-links-5",
+    "label": "Contact Us",
+    "url": "/"
+  },
+  {
+    "id": "fylo-landing-page-footer-links-6",
+    "label": "Terms",
+    "url": "/"
+  },
+  {
+    "id": "fylo-landing-page-footer-links-7",
+    "label": "Privacy",
+    "url": "/"
+  }
+]
